@@ -1,7 +1,7 @@
 POLÍTICA DE PRIVACIDAD Y TÉRMINOS DE USO
-Última actualización: [Fecha, ej. 1 de diciembre de 2026]
+Última actualización: [1 de diciembre de 2026]
 
-El presente documento establece los Términos de Uso, Limitación de Responsabilidad y Política de Privacidad aplicables al uso de la aplicación móvil [Nombre de la Aplicación] (en adelante, "la Aplicación"), desarrollada y operada por [Tu Nombre o Razón Social] (en adelante, "el Desarrollador").
+El presente documento establece los Términos de Uso, Limitación de Responsabilidad y Política de Privacidad aplicables al uso de la aplicación móvil MedOrder Pro, desarrollada y operada por el Desarrollador Leontics.
 
 Al descargar, instalar, acceder o utilizar la Aplicación, usted (en adelante, "el Usuario") acepta expresamente quedar vinculado por las condiciones aquí descritas. Si no está de acuerdo con estos términos, debe abstenerse de utilizar la Aplicación y desinstalarla de inmediato.
 
@@ -27,11 +27,9 @@ El Usuario declara bajo juramento que posee las credenciales y facultades legale
 4. PRIVACIDAD Y TRATAMIENTO DE DATOS DE PACIENTES
 Para cumplir con las normativas de privacidad y confidencialidad clínica (tales como la Ley N° 19.628 sobre Protección de la Vida Privada y la Ley N° 20.584 en Chile, o sus equivalentes locales):
 
-Almacenamiento Local / No Recolección: [Elige la opción que corresponda a la arquitectura de tu app y borra la otra]
+Almacenamiento Local / No Recolección:
 
-Opción A (Si la app guarda todo en el teléfono del médico y no tienes servidores propios): La Aplicación funciona de manera local en el dispositivo del Usuario. El Desarrollador no recopila, almacena, transmite ni tiene acceso a los datos personales o clínicos de los pacientes ingresados en los formularios, ni a las órdenes médicas generadas. Toda la información reside exclusivamente en la memoria del dispositivo del Usuario.
-
-Opción B (Si usas nube/Firebase): Los datos ingresados se almacenan de forma cifrada bajo la cuenta exclusiva del Usuario. El Desarrollador actúa únicamente como encargado técnico del alojamiento, sin acceder, analizar ni comercializar el contenido clínico generado.
+Los datos ingresados se almacenan de forma cifrada bajo la cuenta exclusiva del Usuario. El Desarrollador actúa únicamente como encargado técnico del alojamiento, sin acceder, analizar ni comercializar el contenido clínico generado.
 
 Deber de custodia del Usuario: Dado que el Usuario ingresa información sensible de terceros (datos personales, RUT/identificación, diagnósticos y solicitudes de exámenes), el Usuario se constituye como el único Responsable del Tratamiento de dichos datos. Es obligación exclusiva del Usuario mantener medidas de seguridad en su dispositivo (contraseñas, bloqueo biométrico, resguardo de archivos PDF exportados) para evitar filtraciones o accesos no autorizados.
 
@@ -45,11 +43,4 @@ El código fuente, diseño de interfaz, logotipos y estructura de la Aplicación
 7. MODIFICACIONES Y CONTACTO
 El Desarrollador se reserva el derecho de actualizar estas políticas en cualquier momento para adaptarlas a cambios técnicos o legales. El uso continuado de la Aplicación tras dichas modificaciones implica su aceptación.
 
-Para consultas técnicas o notificaciones legales relacionadas con la Aplicación, puede contactar al Desarrollador a través del correo electrónico: [Tu correo electrónico de soporte].
-
-Recomendaciones técnicas para tu implementación (Google Play / App Store):
-Checkbox obligatorio (Consentimiento expreso): En el primer inicio de la app (pantalla de onboarding), coloca una casilla de verificación desmarcada por defecto que diga: "Declaro ser un profesional de la salud habilitado, acepto la Política de Privacidad y Términos de Uso, y asumo la total responsabilidad legal por las órdenes generadas". Bloquea el botón de "Continuar" hasta que el usuario marque la casilla.
-
-Pie de página automático en el PDF: Agrega una línea discreta en la parte inferior de las órdenes exportadas que indique: "Documento generado mediante herramienta de asistencia administrativa [Nombre App]. La validez clínica y legal es responsabilidad exclusiva del profesional emisor".
-
-Alojamiento: Si vas a subirla a Google Play, recuerda alojar este texto en una URL pública (por ejemplo, mediante GitHub Pages o Google Sites) para enlazarla en la ficha de la Play Console, y declarar en la sección de "Seguridad de los datos" si la app recoge o no datos (si es procesamiento 100% local en el teléfono, marcas que no recopilas datos de usuario en servidores externos).
+Para consultas técnicas o notificaciones legales relacionadas con la Aplicación, puede contactar al Desarrollador a través del correo electrónico: leontics2026@gmail.com.
