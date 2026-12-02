@@ -1,7 +1,7 @@
 POLÍTICA DE PRIVACIDAD Y TÉRMINOS DE USO
 Última actualización: [1 de diciembre de 2026]
 
-El presente documento establece los Términos de Uso, Limitación de Responsabilidad y Política de Privacidad aplicables al uso de la aplicación móvil MedOrder Pro, desarrollada y operada por el Desarrollador Leontics.
+El presente documento establece los Términos de Uso, Limitación de Responsabilidad y Política de Privacidad aplicables al uso de la aplicación móvil MedREX, desarrollada y operada por el Desarrollador Leontics.
 
 Al descargar, instalar, acceder o utilizar la Aplicación, usted (en adelante, "el Usuario") acepta expresamente quedar vinculado por las condiciones aquí descritas. Si no está de acuerdo con estos términos, debe abstenerse de utilizar la Aplicación y desinstalarla de inmediato.
 
